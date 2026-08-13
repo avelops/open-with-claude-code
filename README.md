@@ -1,3 +1,6 @@
+
+
+```markdown
 # Open with Claude Code - Windows Context Menu Extension
 
 This extension adds "Open with Claude Code" to your Windows right-click context menu, allowing you to quickly launch Claude Code in any folder.
@@ -40,6 +43,7 @@ Alternatively, use **Shift+F10** to directly open the legacy context menu.
 - `remove_context_menu.reg` - Uninstaller script  
 - `claude.ico` - Custom Claude icon for the context menu
 - `open_with_claude.bat` - Optional batch script helper
+- `.claude/settings.local.json` - Claude Code permissions configuration for allowed operations
 
 ## Uninstallation
 
@@ -56,3 +60,4 @@ To remove the context menu entries:
 - If the menu doesn't appear, try restarting Windows Explorer (Ctrl+Shift+Esc → End Task on Windows Explorer → File → Run new task → explorer.exe)
 - Ensure the `claude` command works in Command Prompt by typing `claude --version`
 - On Windows 11, look under "Show more options" if you don't see the menu item immediately
+```
